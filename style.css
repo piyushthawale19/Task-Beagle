@@ -1,0 +1,53 @@
+body {
+  /* padding: 10px; */
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+}
+
+#blog-table {
+  border: solid black 1px;
+  padding-left: 20px;
+  padding-bottom: 15px;
+
+}
+#heading {
+  border-bottom: 3px solid black;
+  display: inline-block;
+  /* padding-bottom: 5px; */
+  font-weight: bold;
+}
+p {
+  /* font-size: 18px; */
+  /* line-height:1.5; */
+  }
+
+b{
+  font-style: italic;
+  font-size:large;
+  
+
+}
+#read-more {
+  color: black;
+   display: inline-block;
+   margin-top: 10px;
+   text-decoration: underline;
+}
+#more-images{
+  color: black;
+   display: inline-block;
+   margin-top: 10px;
+   text-decoration: underline;
+}
+img{
+    width: 300px;
+    height: 190px;
+}
+#images{
+    border-bottom: 3px solid black;
+    width: 110px;
+}
+ol {
+    font-size: 16px;
+    line-height: 1.6;
+}
